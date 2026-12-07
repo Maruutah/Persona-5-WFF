@@ -1,21 +1,54 @@
-.gradle
+<<<<<<< Updated upstream
+*.iml
+.gradle/
+.idea/
+.kotlin/
+local.properties
 **/build/
-!src/**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+.DS_Store
 
-# Ignore Gradle GUI config
-gradle-app.setting
+# Local Gradle installations and caches
+gradle/caches/
+gradle/daemon/
+gradle/gradle-*/
+gradle/kotlin-profile/
+gradle/native/
+gradle/notifications/
+gradle/wrapper/dists/
 
-# Avoid ignoring Gradle wrapper jar file (.jar files are usually ignored)
-!gradle-wrapper.jar
+# Generated application packages
+app/release/
+*.apk
+*.aab
 
-# Avoid ignore Gradle wrappper properties
-!gradle-wrapper.properties
+# Signing credentials
+*.jks
+*.keystore
+=======
+# Android/Gradle build output
+build/
+**/build/
+.gradle/
 
-# Cache of project
-.gradletasknamecache
+# Gradle runtime/cache artifacts that can create very long paths
+gradle/caches/
+gradle/daemon/
+gradle/gradle-*/
+gradle/wrapper/dists/
+gradle/kotlin-profile/
+gradle/native/
+gradle/notifications/
 
-# Eclipse Gradle plugin generated files
-# Eclipse Core
-.project
-# JDT-specific (Eclipse Java Development Tools)
-.classpath
+# IDE/local machine files
+.idea/
+*.iml
+local.properties
+
+# Generated signing and release artifacts
+*.apk
+*.aab
+app/release/
+>>>>>>> Stashed changes

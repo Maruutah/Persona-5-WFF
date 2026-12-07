@@ -1,0 +1,332 @@
+[
+  {
+    "id": 0,
+    "status": "approximated",
+    "reason": "Facer shape geometry/effects may differ from WFF"
+  },
+  {
+    "id": 1,
+    "status": "translated",
+    "resource": "fssvnziurk"
+  },
+  {
+    "id": 2,
+    "status": "not_rendered",
+    "reason": "No image hash in original layer; retained in source JSON"
+  },
+  {
+    "id": 3,
+    "status": "translated",
+    "resource": "dt8nk3qhr5"
+  },
+  {
+    "id": 4,
+    "status": "translated_conditional",
+    "original": "$#DH#>=12&&#DH#<13?Noon: $"
+  },
+  {
+    "id": 5,
+    "status": "approximated",
+    "reason": "Facer shape geometry/effects may differ from WFF"
+  },
+  {
+    "id": 6,
+    "status": "approximated",
+    "reason": "Facer shape geometry/effects may differ from WFF"
+  },
+  {
+    "id": 7,
+    "status": "translated_expression",
+    "original": "#Dd#"
+  },
+  {
+    "id": 8,
+    "status": "translated_expression",
+    "original": "#Dd#"
+  },
+  {
+    "id": 9,
+    "status": "translated_expression",
+    "original": "#DM#"
+  },
+  {
+    "id": 10,
+    "status": "translated_expression",
+    "original": "#DM#"
+  },
+  {
+    "id": 11,
+    "status": "translated_expression",
+    "original": "#Dd#"
+  },
+  {
+    "id": 12,
+    "status": "approximated",
+    "reason": "Facer shape geometry/effects may differ from WFF"
+  },
+  {
+    "id": 13,
+    "status": "translated_expression",
+    "original": "#DM#"
+  },
+  {
+    "id": 14,
+    "status": "translated_expression",
+    "original": "#Dd#"
+  },
+  {
+    "id": 15,
+    "status": "approximated",
+    "reason": "Facer shape geometry/effects may differ from WFF"
+  },
+  {
+    "id": 16,
+    "status": "translated_expression",
+    "original": "#DEEEE#"
+  },
+  {
+    "id": 17,
+    "status": "translated_expression",
+    "original": "#DEEEE#"
+  },
+  {
+    "id": 18,
+    "status": "translated_conditional",
+    "original": "$#DEEEE#==Sunday? Sunday : $"
+  },
+  {
+    "id": 19,
+    "status": "translated_conditional",
+    "original": "$#DEEEE#==Saturday? Saturday :  $"
+  },
+  {
+    "id": 20,
+    "status": "approximated",
+    "reason": "Facer shape geometry/effects may differ from WFF"
+  },
+  {
+    "id": 21,
+    "status": "disabled_pending_weather_mapping",
+    "reason": "Facer WCCI code requires mapping to WFF weather source; image included but hidden"
+  },
+  {
+    "id": 22,
+    "status": "disabled_pending_weather_mapping",
+    "reason": "Facer WCCI code requires mapping to WFF weather source; image included but hidden"
+  },
+  {
+    "id": 23,
+    "status": "disabled_pending_weather_mapping",
+    "reason": "Facer WCCI code requires mapping to WFF weather source; image included but hidden"
+  },
+  {
+    "id": 24,
+    "status": "disabled_pending_weather_mapping",
+    "reason": "Facer WCCI code requires mapping to WFF weather source; image included but hidden"
+  },
+  {
+    "id": 25,
+    "status": "disabled_pending_weather_mapping",
+    "reason": "Facer WCCI code requires mapping to WFF weather source; image included but hidden"
+  },
+  {
+    "id": 26,
+    "status": "disabled_pending_weather_mapping",
+    "reason": "Facer WCCI code requires mapping to WFF weather source; image included but hidden"
+  },
+  {
+    "id": 27,
+    "status": "disabled_pending_weather_mapping",
+    "reason": "Facer WCCI code requires mapping to WFF weather source; image included but hidden"
+  },
+  {
+    "id": 28,
+    "status": "disabled_pending_weather_mapping",
+    "reason": "Facer WCCI code requires mapping to WFF weather source; image included but hidden"
+  },
+  {
+    "id": 29,
+    "status": "disabled_pending_weather_mapping",
+    "reason": "Facer WCCI code requires mapping to WFF weather source; image included but hidden"
+  },
+  {
+    "id": 30,
+    "status": "translated_conditional",
+    "original": "$#DH#>=5&&#DH#<12?Morning: $"
+  },
+  {
+    "id": 31,
+    "status": "translated_conditional",
+    "original": "$#DH#>=5&&#DH#<12?Morning: $"
+  },
+  {
+    "id": 32,
+    "status": "preserved_in_source_only",
+    "reason": "Original layer disabled in both active states"
+  },
+  {
+    "id": 33,
+    "status": "translated_conditional",
+    "original": "$#DH#>=12&&#DH#<13?Noon: $"
+  },
+  {
+    "id": 34,
+    "status": "translated_conditional",
+    "original": "$#DH#>=12&&#DH#<13?Noon: $"
+  },
+  {
+    "id": 35,
+    "status": "preserved_in_source_only",
+    "reason": "Original layer disabled in both active states"
+  },
+  {
+    "id": 36,
+    "status": "translated_conditional",
+    "original": "$#DH#>=13&&#DH#<18?Afternoon: $"
+  },
+  {
+    "id": 37,
+    "status": "translated_conditional",
+    "original": "$#DH#>=13&&#DH#<18?Afternoon: $"
+  },
+  {
+    "id": 38,
+    "status": "preserved_in_source_only",
+    "reason": "Original layer disabled in both active states"
+  },
+  {
+    "id": 39,
+    "status": "translated_conditional",
+    "original": "$#DH#>=18&&#DH#<24?Evening: $"
+  },
+  {
+    "id": 40,
+    "status": "translated_conditional",
+    "original": "$#DH#>=18&&#DH#<24?Evening: $"
+  },
+  {
+    "id": 41,
+    "status": "preserved_in_source_only",
+    "reason": "Original layer disabled in both active states"
+  },
+  {
+    "id": 42,
+    "status": "translated_conditional",
+    "original": "$#DH#>=0&&#DH#<5?Night: $"
+  },
+  {
+    "id": 43,
+    "status": "translated_conditional",
+    "original": "$#DH#>=0&&#DH#<5?Night: $"
+  },
+  {
+    "id": 44,
+    "status": "preserved_in_source_only",
+    "reason": "Original layer disabled in both active states"
+  },
+  {
+    "id": 45,
+    "status": "translated_literal",
+    "original": ":"
+  },
+  {
+    "id": 46,
+    "status": "translated_literal",
+    "original": ":"
+  },
+  {
+    "id": 47,
+    "status": "translated_expression",
+    "original": "#Db#"
+  },
+  {
+    "id": 48,
+    "status": "translated_expression",
+    "original": "#Db#"
+  },
+  {
+    "id": 49,
+    "status": "translated_expression",
+    "original": "#DmZ#"
+  },
+  {
+    "id": 50,
+    "status": "translated_expression",
+    "original": "#DmZ#"
+  },
+  {
+    "id": 51,
+    "status": "translated_expression",
+    "original": "#DsZ#"
+  },
+  {
+    "id": 52,
+    "status": "translated_expression",
+    "original": "#DsZ#"
+  },
+  {
+    "id": 53,
+    "status": "translated_literal",
+    "original": ":"
+  },
+  {
+    "id": 54,
+    "status": "translated_literal",
+    "original": ":"
+  },
+  {
+    "id": 55,
+    "status": "translated",
+    "resource": "fuwg0gnk2o"
+  },
+  {
+    "id": 56,
+    "status": "translated",
+    "resource": "fuwg0gnk2o"
+  },
+  {
+    "id": 57,
+    "status": "translated_expression",
+    "original": "#ZSC#"
+  },
+  {
+    "id": 58,
+    "status": "translated_expression",
+    "original": "#ZSC#"
+  },
+  {
+    "id": 59,
+    "status": "approximated",
+    "reason": "Facer shape geometry/effects may differ from WFF"
+  },
+  {
+    "id": 60,
+    "status": "translated_expression",
+    "original": "#BLN#"
+  },
+  {
+    "id": 61,
+    "status": "translated_expression",
+    "original": "#PBN#"
+  },
+  {
+    "id": 62,
+    "status": "translated",
+    "resource": "j367yzm3ct"
+  },
+  {
+    "id": 63,
+    "status": "translated",
+    "resource": "emi54rll92"
+  },
+  {
+    "id": 64,
+    "status": "not_rendered",
+    "reason": "No image hash in original layer; retained in source JSON"
+  },
+  {
+    "id": 65,
+    "status": "not_rendered",
+    "reason": "No image hash in original layer; retained in source JSON"
+  }
+]

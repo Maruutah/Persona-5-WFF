@@ -1,0 +1,1967 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WatchFace width="320" height="320" clipShape="CIRCLE">
+    <Scene>
+        <!-- Facer layer 0 -->
+        <PartDraw name="layer_0" x="0" y="0" width="320" height="320" angle="0">
+            <Ellipse x="0" y="0" width="320" height="320">
+                <Fill color="#FF000000" />
+            </Ellipse>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartDraw>
+        <!-- Facer layer 1 -->
+        <PartImage name="layer_1" x="0" y="0" width="320" height="320" angle="0">
+            <Image resource="p5_night_background" />
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartImage>
+        <!-- Facer layer 2: no source image -->
+        <!-- Facer layer 3 -->
+        <Condition>
+            <Expressions>
+                <Expression name="show_3">([WEATHER.IS_AVAILABLE] &amp;&amp; [WEATHER.IS_DAY]) || (![WEATHER.IS_AVAILABLE] &amp;&amp; [HOUR_0_23] &gt;= 5 &amp;&amp; [HOUR_0_23] &lt; 19)</Expression>
+            </Expressions>
+            <Compare expression="show_3">
+                <PartImage name="layer_3" x="0" y="0" width="320" height="320" angle="0">
+                    <Image resource="p5_day_background" />
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                </PartImage>
+            </Compare>
+        </Condition>
+        <!-- Facer layer 4 -->
+        <Condition>
+            <Expressions>
+                <Expression name="show_4">[HOUR_0_23] &gt;= 12 &amp;&amp; [HOUR_0_23] &lt; 13</Expression>
+            </Expressions>
+            <Compare expression="show_4">
+                <PartText name="layer_4" x="182" y="221" width="127" height="32" pivotY="0.75" angle="7">
+                    <Text align="CENTER">
+                        <Font family="yikes" size="24" color="#FF000000">
+                            <Outline color="#FF000000" width="8">Noon</Outline>
+                        </Font>
+                    </Text>
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                </PartText>
+            </Compare>
+        </Condition>
+        <!-- Facer layer 5 -->
+        <PartDraw name="layer_5" x="130" y="50" width="66" height="43" pivotX="0" pivotY="0" angle="341">
+            <Rectangle x="0" y="0" width="66" height="43">
+                <Fill color="#FFFFFFFF" />
+            </Rectangle>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartDraw>
+        <Group name="calendar_month_bottom" x="-14" y="0" width="320" height="320" pivotX="0.2" pivotY="0.28" angle="5">
+            <Condition>
+                <Expressions>
+                    <Expression name="show_calendar_month_1000_bottom">[MONTH] == 10 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_100_bottom">[MONTH] == 1 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_10_bottom">[MONTH] == 10 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_1100_bottom">[MONTH] == 11 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_11_bottom">[MONTH] == 11 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_1200_bottom">[MONTH] == 12 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_12_bottom">[MONTH] == 12 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_1_bottom">[MONTH] == 1 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_200_bottom">[MONTH] == 2 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_2_bottom">[MONTH] == 2 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_300_bottom">[MONTH] == 3 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_3_bottom">[MONTH] == 3 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_400_bottom">[MONTH] == 4 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_4_bottom">[MONTH] == 4 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_500_bottom">[MONTH] == 5 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_5_bottom">[MONTH] == 5 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_600_bottom">[MONTH] == 6 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_6_bottom">[MONTH] == 6 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_700_bottom">[MONTH] == 7 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_7_bottom">[MONTH] == 7 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_800_bottom">[MONTH] == 8 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_8_bottom">[MONTH] == 8 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_900_bottom">[MONTH] == 9 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_9_bottom">[MONTH] == 9 &amp;&amp; [DAY] &lt; 10</Expression>
+                </Expressions>
+                <Compare expression="show_calendar_month_1000_bottom">
+                    <PartImage name="calendar_month_1000_bottom" x="36" y="50" width="81" height="78">
+                        <Image resource="calendar_month_1000_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_100_bottom">
+                    <PartImage name="calendar_month_100_bottom" x="46" y="54" width="68" height="75">
+                        <Image resource="calendar_month_100_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_10_bottom">
+                    <PartImage name="calendar_month_10_bottom" x="49" y="50" width="81" height="78">
+                        <Image resource="calendar_month_10_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_1100_bottom">
+                    <PartImage name="calendar_month_1100_bottom" x="40" y="53" width="75" height="73">
+                        <Image resource="calendar_month_1100_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_11_bottom">
+                    <PartImage name="calendar_month_11_bottom" x="54" y="53" width="75" height="73">
+                        <Image resource="calendar_month_11_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_1200_bottom">
+                    <PartImage name="calendar_month_1200_bottom" x="36" y="49" width="81" height="79">
+                        <Image resource="calendar_month_1200_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_12_bottom">
+                    <PartImage name="calendar_month_12_bottom" x="50" y="49" width="81" height="79">
+                        <Image resource="calendar_month_12_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_1_bottom">
+                    <PartImage name="calendar_month_1_bottom" x="62" y="54" width="68" height="75">
+                        <Image resource="calendar_month_1_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_200_bottom">
+                    <PartImage name="calendar_month_200_bottom" x="45" y="54" width="71" height="70">
+                        <Image resource="calendar_month_200_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_2_bottom">
+                    <PartImage name="calendar_month_2_bottom" x="61" y="54" width="72" height="70">
+                        <Image resource="calendar_month_2_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_300_bottom">
+                    <PartImage name="calendar_month_300_bottom" x="44" y="55" width="73" height="72">
+                        <Image resource="calendar_month_300_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_3_bottom">
+                    <PartImage name="calendar_month_3_bottom" x="54" y="55" width="73" height="72">
+                        <Image resource="calendar_month_3_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_400_bottom">
+                    <PartImage name="calendar_month_400_bottom" x="45" y="54" width="72" height="73">
+                        <Image resource="calendar_month_400_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_4_bottom">
+                    <PartImage name="calendar_month_4_bottom" x="59" y="54" width="72" height="73">
+                        <Image resource="calendar_month_4_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_500_bottom">
+                    <PartImage name="calendar_month_500_bottom" x="47" y="56" width="70" height="72">
+                        <Image resource="calendar_month_500_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_5_bottom">
+                    <PartImage name="calendar_month_5_bottom" x="60" y="56" width="71" height="72">
+                        <Image resource="calendar_month_5_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_600_bottom">
+                    <PartImage name="calendar_month_600_bottom" x="53" y="55" width="66" height="72">
+                        <Image resource="calendar_month_600_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_6_bottom">
+                    <PartImage name="calendar_month_6_bottom" x="66" y="55" width="66" height="72">
+                        <Image resource="calendar_month_6_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_700_bottom">
+                    <PartImage name="calendar_month_700_bottom" x="52" y="56" width="66" height="70">
+                        <Image resource="calendar_month_700_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_7_bottom">
+                    <PartImage name="calendar_month_7_bottom" x="66" y="56" width="65" height="70">
+                        <Image resource="calendar_month_7_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_800_bottom">
+                    <PartImage name="calendar_month_800_bottom" x="47" y="54" width="70" height="73">
+                        <Image resource="calendar_month_800_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_8_bottom">
+                    <PartImage name="calendar_month_8_bottom" x="60" y="54" width="71" height="73">
+                        <Image resource="calendar_month_8_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_900_bottom">
+                    <PartImage name="calendar_month_900_bottom" x="47" y="54" width="70" height="73">
+                        <Image resource="calendar_month_900_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_9_bottom">
+                    <PartImage name="calendar_month_9_bottom" x="59" y="55" width="70" height="72">
+                        <Image resource="calendar_month_9_bottom" />
+                    </PartImage>
+                </Compare>
+            </Condition>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </Group>
+        <Group name="calendar_day_bottom" x="0" y="0" width="320" height="320">
+            <Condition>
+                <Expressions>
+                    <Expression name="show_calendar_day_0_bottom">[DAY] == 0</Expression>
+                    <Expression name="show_calendar_day_10_bottom">[DAY] == 10</Expression>
+                    <Expression name="show_calendar_day_11_bottom">[DAY] == 11</Expression>
+                    <Expression name="show_calendar_day_12_bottom">[DAY] == 12</Expression>
+                    <Expression name="show_calendar_day_13_bottom">[DAY] == 13</Expression>
+                    <Expression name="show_calendar_day_14_bottom">[DAY] == 14</Expression>
+                    <Expression name="show_calendar_day_15_bottom">[DAY] == 15</Expression>
+                    <Expression name="show_calendar_day_16_bottom">[DAY] == 16</Expression>
+                    <Expression name="show_calendar_day_17_bottom">[DAY] == 17</Expression>
+                    <Expression name="show_calendar_day_18_bottom">[DAY] == 18</Expression>
+                    <Expression name="show_calendar_day_19_bottom">[DAY] == 19</Expression>
+                    <Expression name="show_calendar_day_1_bottom">[DAY] == 1</Expression>
+                    <Expression name="show_calendar_day_20_bottom">[DAY] == 20</Expression>
+                    <Expression name="show_calendar_day_21_bottom">[DAY] == 21</Expression>
+                    <Expression name="show_calendar_day_22_bottom">[DAY] == 22</Expression>
+                    <Expression name="show_calendar_day_23_bottom">[DAY] == 23</Expression>
+                    <Expression name="show_calendar_day_24_bottom">[DAY] == 24</Expression>
+                    <Expression name="show_calendar_day_25_bottom">[DAY] == 25</Expression>
+                    <Expression name="show_calendar_day_26_bottom">[DAY] == 26</Expression>
+                    <Expression name="show_calendar_day_27_bottom">[DAY] == 27</Expression>
+                    <Expression name="show_calendar_day_28_bottom">[DAY] == 28</Expression>
+                    <Expression name="show_calendar_day_29_bottom">[DAY] == 29</Expression>
+                    <Expression name="show_calendar_day_2_bottom">[DAY] == 2</Expression>
+                    <Expression name="show_calendar_day_30_bottom">[DAY] == 30</Expression>
+                    <Expression name="show_calendar_day_31_bottom">[DAY] == 31</Expression>
+                    <Expression name="show_calendar_day_3_bottom">[DAY] == 3</Expression>
+                    <Expression name="show_calendar_day_4_bottom">[DAY] == 4</Expression>
+                    <Expression name="show_calendar_day_5_bottom">[DAY] == 5</Expression>
+                    <Expression name="show_calendar_day_6_bottom">[DAY] == 6</Expression>
+                    <Expression name="show_calendar_day_7_bottom">[DAY] == 7</Expression>
+                    <Expression name="show_calendar_day_8_bottom">[DAY] == 8</Expression>
+                    <Expression name="show_calendar_day_9_bottom">[DAY] == 9</Expression>
+                </Expressions>
+                <Compare expression="show_calendar_day_0_bottom">
+                    <PartImage name="calendar_day_0_bottom" x="100" y="43" width="56" height="79">
+                        <Image resource="calendar_day_0_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_10_bottom">
+                    <PartImage name="calendar_day_10_bottom" x="65" y="43" width="91" height="93">
+                        <Image resource="calendar_day_10_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_11_bottom">
+                    <PartImage name="calendar_day_11_bottom" x="65" y="42" width="90" height="94">
+                        <Image resource="calendar_day_11_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_12_bottom">
+                    <PartImage name="calendar_day_12_bottom" x="65" y="46" width="93" height="90">
+                        <Image resource="calendar_day_12_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_13_bottom">
+                    <PartImage name="calendar_day_13_bottom" x="65" y="45" width="91" height="91">
+                        <Image resource="calendar_day_13_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_14_bottom">
+                    <PartImage name="calendar_day_14_bottom" x="65" y="45" width="91" height="91">
+                        <Image resource="calendar_day_14_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_15_bottom">
+                    <PartImage name="calendar_day_15_bottom" x="65" y="45" width="92" height="91">
+                        <Image resource="calendar_day_15_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_16_bottom">
+                    <PartImage name="calendar_day_16_bottom" x="65" y="46" width="89" height="90">
+                        <Image resource="calendar_day_16_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_17_bottom">
+                    <PartImage name="calendar_day_17_bottom" x="65" y="44" width="91" height="92">
+                        <Image resource="calendar_day_17_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_18_bottom">
+                    <PartImage name="calendar_day_18_bottom" x="65" y="44" width="89" height="92">
+                        <Image resource="calendar_day_18_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_19_bottom">
+                    <PartImage name="calendar_day_19_bottom" x="65" y="45" width="90" height="91">
+                        <Image resource="calendar_day_19_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_1_bottom">
+                    <PartImage name="calendar_day_1_bottom" x="88" y="41" width="54" height="88">
+                        <Image resource="calendar_day_1_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_20_bottom">
+                    <PartImage name="calendar_day_20_bottom" x="67" y="43" width="89" height="93">
+                        <Image resource="calendar_day_20_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_21_bottom">
+                    <PartImage name="calendar_day_21_bottom" x="67" y="42" width="88" height="94">
+                        <Image resource="calendar_day_21_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_22_bottom">
+                    <PartImage name="calendar_day_22_bottom" x="67" y="48" width="90" height="88">
+                        <Image resource="calendar_day_22_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_23_bottom">
+                    <PartImage name="calendar_day_23_bottom" x="67" y="45" width="89" height="91">
+                        <Image resource="calendar_day_23_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_24_bottom">
+                    <PartImage name="calendar_day_24_bottom" x="67" y="44" width="89" height="92">
+                        <Image resource="calendar_day_24_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_25_bottom">
+                    <PartImage name="calendar_day_25_bottom" x="67" y="45" width="90" height="91">
+                        <Image resource="calendar_day_25_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_26_bottom">
+                    <PartImage name="calendar_day_26_bottom" x="67" y="47" width="87" height="89">
+                        <Image resource="calendar_day_26_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_27_bottom">
+                    <PartImage name="calendar_day_27_bottom" x="67" y="44" width="87" height="92">
+                        <Image resource="calendar_day_27_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_28_bottom">
+                    <PartImage name="calendar_day_28_bottom" x="67" y="44" width="87" height="92">
+                        <Image resource="calendar_day_28_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_29_bottom">
+                    <PartImage name="calendar_day_29_bottom" x="67" y="45" width="88" height="91">
+                        <Image resource="calendar_day_29_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_2_bottom">
+                    <PartImage name="calendar_day_2_bottom" x="79" y="47" width="64" height="80">
+                        <Image resource="calendar_day_2_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_30_bottom">
+                    <PartImage name="calendar_day_30_bottom" x="67" y="43" width="89" height="88">
+                        <Image resource="calendar_day_30_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_31_bottom">
+                    <PartImage name="calendar_day_31_bottom" x="67" y="42" width="89" height="89">
+                        <Image resource="calendar_day_31_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_3_bottom">
+                    <PartImage name="calendar_day_3_bottom" x="83" y="45" width="59" height="80">
+                        <Image resource="calendar_day_3_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_4_bottom">
+                    <PartImage name="calendar_day_4_bottom" x="77" y="44" width="64" height="82">
+                        <Image resource="calendar_day_4_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_5_bottom">
+                    <PartImage name="calendar_day_5_bottom" x="79" y="44" width="65" height="82">
+                        <Image resource="calendar_day_5_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_6_bottom">
+                    <PartImage name="calendar_day_6_bottom" x="81" y="46" width="56" height="78">
+                        <Image resource="calendar_day_6_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_7_bottom">
+                    <PartImage name="calendar_day_7_bottom" x="82" y="42" width="61" height="82">
+                        <Image resource="calendar_day_7_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_8_bottom">
+                    <PartImage name="calendar_day_8_bottom" x="80" y="43" width="60" height="84">
+                        <Image resource="calendar_day_8_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_9_bottom">
+                    <PartImage name="calendar_day_9_bottom" x="80" y="45" width="61" height="79">
+                        <Image resource="calendar_day_9_bottom" />
+                    </PartImage>
+                </Compare>
+            </Condition>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </Group>
+        <Group name="calendar_week_bottom" x="-8" y="0" width="320" height="320">
+            <Condition>
+                <Expressions>
+                    <Expression name="show_calendar_week_friday_bottom">[DAY_OF_WEEK] == 6</Expression>
+                    <Expression name="show_calendar_week_monday_bottom">[DAY_OF_WEEK] == 2</Expression>
+                    <Expression name="show_calendar_week_saturday_bottom">[DAY_OF_WEEK] == 7</Expression>
+                    <Expression name="show_calendar_week_sunday_bottom">[DAY_OF_WEEK] == 1</Expression>
+                    <Expression name="show_calendar_week_thursday_bottom">[DAY_OF_WEEK] == 5</Expression>
+                    <Expression name="show_calendar_week_tuesday_bottom">[DAY_OF_WEEK] == 3</Expression>
+                    <Expression name="show_calendar_week_wednesday_bottom">[DAY_OF_WEEK] == 4</Expression>
+                </Expressions>
+                <Compare expression="show_calendar_week_friday_bottom">
+                    <PartImage name="calendar_week_friday_bottom" x="94" y="75" width="100" height="65">
+                        <Image resource="calendar_week_friday_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_week_monday_bottom">
+                    <PartImage name="calendar_week_monday_bottom" x="95" y="71" width="102" height="68">
+                        <Image resource="calendar_week_monday_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_week_saturday_bottom">
+                    <PartImage name="calendar_week_saturday_bottom" x="103" y="72" width="108" height="65">
+                        <Image resource="calendar_week_saturday_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_week_sunday_bottom">
+                    <PartImage name="calendar_week_sunday_bottom" x="103" y="76" width="97" height="65">
+                        <Image resource="calendar_week_sunday_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_week_thursday_bottom">
+                    <PartImage name="calendar_week_thursday_bottom" x="92" y="72" width="109" height="71">
+                        <Image resource="calendar_week_thursday_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_week_tuesday_bottom">
+                    <PartImage name="calendar_week_tuesday_bottom" x="93" y="71" width="108" height="74">
+                        <Image resource="calendar_week_tuesday_bottom" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_week_wednesday_bottom">
+                    <PartImage name="calendar_week_wednesday_bottom" x="99" y="71" width="118" height="74">
+                        <Image resource="calendar_week_wednesday_bottom" />
+                    </PartImage>
+                </Compare>
+            </Condition>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </Group>
+        <Group name="calendar_month_middle" x="-14" y="0" width="320" height="320" pivotX="0.2" pivotY="0.28" angle="5">
+            <Condition>
+                <Expressions>
+                    <Expression name="show_calendar_month_1000_middle">[MONTH] == 10 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_100_middle">[MONTH] == 1 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_10_middle">[MONTH] == 10 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_1100_middle">[MONTH] == 11 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_11_middle">[MONTH] == 11 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_1200_middle">[MONTH] == 12 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_12_middle">[MONTH] == 12 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_1_middle">[MONTH] == 1 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_200_middle">[MONTH] == 2 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_2_middle">[MONTH] == 2 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_300_middle">[MONTH] == 3 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_3_middle">[MONTH] == 3 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_400_middle">[MONTH] == 4 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_4_middle">[MONTH] == 4 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_500_middle">[MONTH] == 5 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_5_middle">[MONTH] == 5 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_600_middle">[MONTH] == 6 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_6_middle">[MONTH] == 6 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_700_middle">[MONTH] == 7 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_7_middle">[MONTH] == 7 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_800_middle">[MONTH] == 8 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_8_middle">[MONTH] == 8 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_900_middle">[MONTH] == 9 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_9_middle">[MONTH] == 9 &amp;&amp; [DAY] &lt; 10</Expression>
+                </Expressions>
+                <Compare expression="show_calendar_month_1000_middle">
+                    <PartImage name="calendar_month_1000_middle" x="40" y="55" width="72" height="68">
+                        <Image resource="calendar_month_1000_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_100_middle">
+                    <PartImage name="calendar_month_100_middle" x="52" y="59" width="58" height="62">
+                        <Image resource="calendar_month_100_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_10_middle">
+                    <PartImage name="calendar_month_10_middle" x="53" y="55" width="73" height="68">
+                        <Image resource="calendar_month_10_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_1100_middle">
+                    <PartImage name="calendar_month_1100_middle" x="47" y="57" width="64" height="64">
+                        <Image resource="calendar_month_1100_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_11_middle">
+                    <PartImage name="calendar_month_11_middle" x="61" y="57" width="64" height="64">
+                        <Image resource="calendar_month_11_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_1200_middle">
+                    <PartImage name="calendar_month_1200_middle" x="42" y="53" width="70" height="68">
+                        <Image resource="calendar_month_1200_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_12_middle">
+                    <PartImage name="calendar_month_12_middle" x="56" y="53" width="70" height="68">
+                        <Image resource="calendar_month_12_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_1_middle">
+                    <PartImage name="calendar_month_1_middle" x="67" y="59" width="58" height="62">
+                        <Image resource="calendar_month_1_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_200_middle">
+                    <PartImage name="calendar_month_200_middle" x="50" y="57" width="62" height="62">
+                        <Image resource="calendar_month_200_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_2_middle">
+                    <PartImage name="calendar_month_2_middle" x="66" y="57" width="63" height="62">
+                        <Image resource="calendar_month_2_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_300_middle">
+                    <PartImage name="calendar_month_300_middle" x="49" y="58" width="63" height="63">
+                        <Image resource="calendar_month_300_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_3_middle">
+                    <PartImage name="calendar_month_3_middle" x="60" y="58" width="62" height="63">
+                        <Image resource="calendar_month_3_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_400_middle">
+                    <PartImage name="calendar_month_400_middle" x="51" y="59" width="62" height="62">
+                        <Image resource="calendar_month_400_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_4_middle">
+                    <PartImage name="calendar_month_4_middle" x="64" y="59" width="62" height="62">
+                        <Image resource="calendar_month_4_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_500_middle">
+                    <PartImage name="calendar_month_500_middle" x="52" y="60" width="60" height="60">
+                        <Image resource="calendar_month_500_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_5_middle">
+                    <PartImage name="calendar_month_5_middle" x="66" y="60" width="60" height="60">
+                        <Image resource="calendar_month_5_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_600_middle">
+                    <PartImage name="calendar_month_600_middle" x="59" y="58" width="54" height="64">
+                        <Image resource="calendar_month_600_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_6_middle">
+                    <PartImage name="calendar_month_6_middle" x="72" y="58" width="54" height="64">
+                        <Image resource="calendar_month_6_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_700_middle">
+                    <PartImage name="calendar_month_700_middle" x="59" y="60" width="53" height="60">
+                        <Image resource="calendar_month_700_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_7_middle">
+                    <PartImage name="calendar_month_7_middle" x="73" y="60" width="53" height="60">
+                        <Image resource="calendar_month_7_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_800_middle">
+                    <PartImage name="calendar_month_800_middle" x="55" y="58" width="57" height="64">
+                        <Image resource="calendar_month_800_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_8_middle">
+                    <PartImage name="calendar_month_8_middle" x="68" y="58" width="58" height="64">
+                        <Image resource="calendar_month_8_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_900_middle">
+                    <PartImage name="calendar_month_900_middle" x="54" y="59" width="58" height="62">
+                        <Image resource="calendar_month_900_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_9_middle">
+                    <PartImage name="calendar_month_9_middle" x="68" y="59" width="57" height="62">
+                        <Image resource="calendar_month_9_middle" />
+                    </PartImage>
+                </Compare>
+            </Condition>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </Group>
+        <Group name="calendar_day_middle" x="0" y="0" width="320" height="320">
+            <Condition>
+                <Expressions>
+                    <Expression name="show_calendar_day_0_middle">[DAY] == 0</Expression>
+                    <Expression name="show_calendar_day_10_middle">[DAY] == 10</Expression>
+                    <Expression name="show_calendar_day_11_middle">[DAY] == 11</Expression>
+                    <Expression name="show_calendar_day_12_middle">[DAY] == 12</Expression>
+                    <Expression name="show_calendar_day_13_middle">[DAY] == 13</Expression>
+                    <Expression name="show_calendar_day_14_middle">[DAY] == 14</Expression>
+                    <Expression name="show_calendar_day_15_middle">[DAY] == 15</Expression>
+                    <Expression name="show_calendar_day_16_middle">[DAY] == 16</Expression>
+                    <Expression name="show_calendar_day_17_middle">[DAY] == 17</Expression>
+                    <Expression name="show_calendar_day_18_middle">[DAY] == 18</Expression>
+                    <Expression name="show_calendar_day_19_middle">[DAY] == 19</Expression>
+                    <Expression name="show_calendar_day_1_middle">[DAY] == 1</Expression>
+                    <Expression name="show_calendar_day_20_middle">[DAY] == 20</Expression>
+                    <Expression name="show_calendar_day_21_middle">[DAY] == 21</Expression>
+                    <Expression name="show_calendar_day_22_middle">[DAY] == 22</Expression>
+                    <Expression name="show_calendar_day_23_middle">[DAY] == 23</Expression>
+                    <Expression name="show_calendar_day_24_middle">[DAY] == 24</Expression>
+                    <Expression name="show_calendar_day_25_middle">[DAY] == 25</Expression>
+                    <Expression name="show_calendar_day_26_middle">[DAY] == 26</Expression>
+                    <Expression name="show_calendar_day_27_middle">[DAY] == 27</Expression>
+                    <Expression name="show_calendar_day_28_middle">[DAY] == 28</Expression>
+                    <Expression name="show_calendar_day_29_middle">[DAY] == 29</Expression>
+                    <Expression name="show_calendar_day_2_middle">[DAY] == 2</Expression>
+                    <Expression name="show_calendar_day_30_middle">[DAY] == 30</Expression>
+                    <Expression name="show_calendar_day_31_middle">[DAY] == 31</Expression>
+                    <Expression name="show_calendar_day_3_middle">[DAY] == 3</Expression>
+                    <Expression name="show_calendar_day_4_middle">[DAY] == 4</Expression>
+                    <Expression name="show_calendar_day_5_middle">[DAY] == 5</Expression>
+                    <Expression name="show_calendar_day_6_middle">[DAY] == 6</Expression>
+                    <Expression name="show_calendar_day_7_middle">[DAY] == 7</Expression>
+                    <Expression name="show_calendar_day_8_middle">[DAY] == 8</Expression>
+                    <Expression name="show_calendar_day_9_middle">[DAY] == 9</Expression>
+                </Expressions>
+                <Compare expression="show_calendar_day_0_middle">
+                    <PartImage name="calendar_day_0_middle" x="105" y="46" width="45" height="72">
+                        <Image resource="calendar_day_0_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_10_middle">
+                    <PartImage name="calendar_day_10_middle" x="71" y="46" width="79" height="85">
+                        <Image resource="calendar_day_10_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_11_middle">
+                    <PartImage name="calendar_day_11_middle" x="71" y="47" width="80" height="84">
+                        <Image resource="calendar_day_11_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_12_middle">
+                    <PartImage name="calendar_day_12_middle" x="71" y="51" width="81" height="80">
+                        <Image resource="calendar_day_12_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_13_middle">
+                    <PartImage name="calendar_day_13_middle" x="71" y="48" width="81" height="83">
+                        <Image resource="calendar_day_13_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_14_middle">
+                    <PartImage name="calendar_day_14_middle" x="71" y="47" width="81" height="84">
+                        <Image resource="calendar_day_14_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_15_middle">
+                    <PartImage name="calendar_day_15_middle" x="71" y="47" width="81" height="84">
+                        <Image resource="calendar_day_15_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_16_middle">
+                    <PartImage name="calendar_day_16_middle" x="71" y="50" width="78" height="81">
+                        <Image resource="calendar_day_16_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_17_middle">
+                    <PartImage name="calendar_day_17_middle" x="71" y="48" width="82" height="83">
+                        <Image resource="calendar_day_17_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_18_middle">
+                    <PartImage name="calendar_day_18_middle" x="71" y="48" width="79" height="83">
+                        <Image resource="calendar_day_18_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_19_middle">
+                    <PartImage name="calendar_day_19_middle" x="71" y="49" width="81" height="82">
+                        <Image resource="calendar_day_19_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_1_middle">
+                    <PartImage name="calendar_day_1_middle" x="92" y="47" width="46" height="80">
+                        <Image resource="calendar_day_1_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_20_middle">
+                    <PartImage name="calendar_day_20_middle" x="72" y="46" width="78" height="84">
+                        <Image resource="calendar_day_20_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_21_middle">
+                    <PartImage name="calendar_day_21_middle" x="72" y="47" width="79" height="83">
+                        <Image resource="calendar_day_21_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_22_middle">
+                    <PartImage name="calendar_day_22_middle" x="72" y="51" width="79" height="79">
+                        <Image resource="calendar_day_22_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_23_middle">
+                    <PartImage name="calendar_day_23_middle" x="72" y="48" width="80" height="82">
+                        <Image resource="calendar_day_23_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_24_middle">
+                    <PartImage name="calendar_day_24_middle" x="72" y="47" width="80" height="83">
+                        <Image resource="calendar_day_24_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_25_middle">
+                    <PartImage name="calendar_day_25_middle" x="72" y="47" width="80" height="83">
+                        <Image resource="calendar_day_25_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_26_middle">
+                    <PartImage name="calendar_day_26_middle" x="72" y="50" width="78" height="80">
+                        <Image resource="calendar_day_26_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_27_middle">
+                    <PartImage name="calendar_day_27_middle" x="72" y="48" width="81" height="82">
+                        <Image resource="calendar_day_27_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_28_middle">
+                    <PartImage name="calendar_day_28_middle" x="72" y="48" width="78" height="82">
+                        <Image resource="calendar_day_28_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_29_middle">
+                    <PartImage name="calendar_day_29_middle" x="72" y="50" width="80" height="80">
+                        <Image resource="calendar_day_29_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_2_middle">
+                    <PartImage name="calendar_day_2_middle" x="85" y="51" width="51" height="72">
+                        <Image resource="calendar_day_2_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_30_middle">
+                    <PartImage name="calendar_day_30_middle" x="71" y="46" width="79" height="80">
+                        <Image resource="calendar_day_30_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_31_middle">
+                    <PartImage name="calendar_day_31_middle" x="71" y="47" width="81" height="79">
+                        <Image resource="calendar_day_31_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_3_middle">
+                    <PartImage name="calendar_day_3_middle" x="87" y="48" width="50" height="72">
+                        <Image resource="calendar_day_3_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_4_middle">
+                    <PartImage name="calendar_day_4_middle" x="83" y="48" width="53" height="74">
+                        <Image resource="calendar_day_4_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_5_middle">
+                    <PartImage name="calendar_day_5_middle" x="86" y="46" width="53" height="75">
+                        <Image resource="calendar_day_5_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_6_middle">
+                    <PartImage name="calendar_day_6_middle" x="86" y="49" width="47" height="69">
+                        <Image resource="calendar_day_6_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_7_middle">
+                    <PartImage name="calendar_day_7_middle" x="90" y="46" width="49" height="72">
+                        <Image resource="calendar_day_7_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_8_middle">
+                    <PartImage name="calendar_day_8_middle" x="85" y="47" width="50" height="71">
+                        <Image resource="calendar_day_8_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_9_middle">
+                    <PartImage name="calendar_day_9_middle" x="86" y="49" width="51" height="71">
+                        <Image resource="calendar_day_9_middle" />
+                    </PartImage>
+                </Compare>
+            </Condition>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </Group>
+        <Group name="calendar_week_middle" x="-8" y="0" width="320" height="320">
+            <Condition>
+                <Expressions>
+                    <Expression name="show_calendar_week_friday_middle">[DAY_OF_WEEK] == 6</Expression>
+                    <Expression name="show_calendar_week_monday_middle">[DAY_OF_WEEK] == 2</Expression>
+                    <Expression name="show_calendar_week_saturday_middle">[DAY_OF_WEEK] == 7</Expression>
+                    <Expression name="show_calendar_week_sunday_middle">[DAY_OF_WEEK] == 1</Expression>
+                    <Expression name="show_calendar_week_thursday_middle">[DAY_OF_WEEK] == 5</Expression>
+                    <Expression name="show_calendar_week_tuesday_middle">[DAY_OF_WEEK] == 3</Expression>
+                    <Expression name="show_calendar_week_wednesday_middle">[DAY_OF_WEEK] == 4</Expression>
+                </Expressions>
+                <Compare expression="show_calendar_week_friday_middle">
+                    <PartImage name="calendar_week_friday_middle" x="101" y="81" width="85" height="55">
+                        <Image resource="calendar_week_friday_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_week_monday_middle">
+                    <PartImage name="calendar_week_monday_middle" x="101" y="77" width="90" height="57">
+                        <Image resource="calendar_week_monday_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_week_saturday_middle">
+                    <PartImage name="calendar_week_saturday_middle" x="107" y="76" width="98" height="57">
+                        <Image resource="calendar_week_saturday_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_week_sunday_middle">
+                    <PartImage name="calendar_week_sunday_middle" x="107" y="80" width="85" height="56">
+                        <Image resource="calendar_week_sunday_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_week_thursday_middle">
+                    <PartImage name="calendar_week_thursday_middle" x="97" y="76" width="102" height="63">
+                        <Image resource="calendar_week_thursday_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_week_tuesday_middle">
+                    <PartImage name="calendar_week_tuesday_middle" x="97" y="77" width="97" height="63">
+                        <Image resource="calendar_week_tuesday_middle" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_week_wednesday_middle">
+                    <PartImage name="calendar_week_wednesday_middle" x="102" y="77" width="111" height="64">
+                        <Image resource="calendar_week_wednesday_middle" />
+                    </PartImage>
+                </Compare>
+            </Condition>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </Group>
+        <Group name="calendar_month_top" x="-14" y="0" width="320" height="320" pivotX="0.2" pivotY="0.28" angle="5">
+            <Condition>
+                <Expressions>
+                    <Expression name="show_calendar_month_1000_top">[MONTH] == 10 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_100_top">[MONTH] == 1 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_10_top">[MONTH] == 10 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_1100_top">[MONTH] == 11 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_11_top">[MONTH] == 11 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_1200_top">[MONTH] == 12 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_12_top">[MONTH] == 12 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_1_top">[MONTH] == 1 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_200_top">[MONTH] == 2 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_2_top">[MONTH] == 2 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_300_top">[MONTH] == 3 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_3_top">[MONTH] == 3 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_400_top">[MONTH] == 4 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_4_top">[MONTH] == 4 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_500_top">[MONTH] == 5 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_5_top">[MONTH] == 5 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_600_top">[MONTH] == 6 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_6_top">[MONTH] == 6 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_700_top">[MONTH] == 7 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_7_top">[MONTH] == 7 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_800_top">[MONTH] == 8 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_8_top">[MONTH] == 8 &amp;&amp; [DAY] &lt; 10</Expression>
+                    <Expression name="show_calendar_month_900_top">[MONTH] == 9 &amp;&amp; [DAY] &gt;= 10</Expression>
+                    <Expression name="show_calendar_month_9_top">[MONTH] == 9 &amp;&amp; [DAY] &lt; 10</Expression>
+                </Expressions>
+                <Compare expression="show_calendar_month_1000_top">
+                    <PartImage name="calendar_month_1000_top" x="49" y="62" width="52" height="48">
+                        <Image resource="calendar_month_1000_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_100_top">
+                    <PartImage name="calendar_month_100_top" x="62" y="66" width="38" height="44">
+                        <Image resource="calendar_month_100_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_10_top">
+                    <PartImage name="calendar_month_10_top" x="62" y="62" width="53" height="48">
+                        <Image resource="calendar_month_10_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_1100_top">
+                    <PartImage name="calendar_month_1100_top" x="52" y="63" width="47" height="48">
+                        <Image resource="calendar_month_1100_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_11_top">
+                    <PartImage name="calendar_month_11_top" x="66" y="63" width="47" height="48">
+                        <Image resource="calendar_month_11_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_1200_top">
+                    <PartImage name="calendar_month_1200_top" x="50" y="62" width="50" height="49">
+                        <Image resource="calendar_month_1200_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_12_top">
+                    <PartImage name="calendar_month_12_top" x="64" y="62" width="50" height="49">
+                        <Image resource="calendar_month_12_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_1_top">
+                    <PartImage name="calendar_month_1_top" x="77" y="66" width="38" height="44">
+                        <Image resource="calendar_month_1_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_200_top">
+                    <PartImage name="calendar_month_200_top" x="58" y="64" width="40" height="46">
+                        <Image resource="calendar_month_200_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_2_top">
+                    <PartImage name="calendar_month_2_top" x="74" y="64" width="41" height="46">
+                        <Image resource="calendar_month_2_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_300_top">
+                    <PartImage name="calendar_month_300_top" x="57" y="64" width="42" height="47">
+                        <Image resource="calendar_month_300_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_3_top">
+                    <PartImage name="calendar_month_3_top" x="67" y="64" width="42" height="47">
+                        <Image resource="calendar_month_3_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_400_top">
+                    <PartImage name="calendar_month_400_top" x="58" y="64" width="44" height="46">
+                        <Image resource="calendar_month_400_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_4_top">
+                    <PartImage name="calendar_month_4_top" x="72" y="64" width="44" height="46">
+                        <Image resource="calendar_month_4_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_500_top">
+                    <PartImage name="calendar_month_500_top" x="60" y="65" width="42" height="46">
+                        <Image resource="calendar_month_500_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_5_top">
+                    <PartImage name="calendar_month_5_top" x="74" y="65" width="41" height="46">
+                        <Image resource="calendar_month_5_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_600_top">
+                    <PartImage name="calendar_month_600_top" x="67" y="64" width="38" height="47">
+                        <Image resource="calendar_month_600_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_6_top">
+                    <PartImage name="calendar_month_6_top" x="80" y="64" width="38" height="47">
+                        <Image resource="calendar_month_6_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_700_top">
+                    <PartImage name="calendar_month_700_top" x="65" y="67" width="33" height="45">
+                        <Image resource="calendar_month_700_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_7_top">
+                    <PartImage name="calendar_month_7_top" x="79" y="67" width="33" height="45">
+                        <Image resource="calendar_month_7_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_800_top">
+                    <PartImage name="calendar_month_800_top" x="64" y="64" width="36" height="47">
+                        <Image resource="calendar_month_800_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_8_top">
+                    <PartImage name="calendar_month_8_top" x="78" y="64" width="36" height="47">
+                        <Image resource="calendar_month_8_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_900_top">
+                    <PartImage name="calendar_month_900_top" x="64" y="64" width="34" height="48">
+                        <Image resource="calendar_month_900_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_month_9_top">
+                    <PartImage name="calendar_month_9_top" x="77" y="64" width="35" height="48">
+                        <Image resource="calendar_month_9_top" />
+                    </PartImage>
+                </Compare>
+            </Condition>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </Group>
+        <Group name="calendar_day_top" x="0" y="0" width="320" height="320">
+            <Condition>
+                <Expressions>
+                    <Expression name="show_calendar_day_0_top">[DAY] == 0</Expression>
+                    <Expression name="show_calendar_day_10_top">[DAY] == 10</Expression>
+                    <Expression name="show_calendar_day_11_top">[DAY] == 11</Expression>
+                    <Expression name="show_calendar_day_12_top">[DAY] == 12</Expression>
+                    <Expression name="show_calendar_day_13_top">[DAY] == 13</Expression>
+                    <Expression name="show_calendar_day_14_top">[DAY] == 14</Expression>
+                    <Expression name="show_calendar_day_15_top">[DAY] == 15</Expression>
+                    <Expression name="show_calendar_day_16_top">[DAY] == 16</Expression>
+                    <Expression name="show_calendar_day_17_top">[DAY] == 17</Expression>
+                    <Expression name="show_calendar_day_18_top">[DAY] == 18</Expression>
+                    <Expression name="show_calendar_day_19_top">[DAY] == 19</Expression>
+                    <Expression name="show_calendar_day_1_top">[DAY] == 1</Expression>
+                    <Expression name="show_calendar_day_20_top">[DAY] == 20</Expression>
+                    <Expression name="show_calendar_day_21_top">[DAY] == 21</Expression>
+                    <Expression name="show_calendar_day_22_top">[DAY] == 22</Expression>
+                    <Expression name="show_calendar_day_23_top">[DAY] == 23</Expression>
+                    <Expression name="show_calendar_day_24_top">[DAY] == 24</Expression>
+                    <Expression name="show_calendar_day_25_top">[DAY] == 25</Expression>
+                    <Expression name="show_calendar_day_26_top">[DAY] == 26</Expression>
+                    <Expression name="show_calendar_day_27_top">[DAY] == 27</Expression>
+                    <Expression name="show_calendar_day_28_top">[DAY] == 28</Expression>
+                    <Expression name="show_calendar_day_29_top">[DAY] == 29</Expression>
+                    <Expression name="show_calendar_day_2_top">[DAY] == 2</Expression>
+                    <Expression name="show_calendar_day_30_top">[DAY] == 30</Expression>
+                    <Expression name="show_calendar_day_31_top">[DAY] == 31</Expression>
+                    <Expression name="show_calendar_day_3_top">[DAY] == 3</Expression>
+                    <Expression name="show_calendar_day_4_top">[DAY] == 4</Expression>
+                    <Expression name="show_calendar_day_5_top">[DAY] == 5</Expression>
+                    <Expression name="show_calendar_day_6_top">[DAY] == 6</Expression>
+                    <Expression name="show_calendar_day_7_top">[DAY] == 7</Expression>
+                    <Expression name="show_calendar_day_8_top">[DAY] == 8</Expression>
+                    <Expression name="show_calendar_day_9_top">[DAY] == 9</Expression>
+                </Expressions>
+                <Compare expression="show_calendar_day_0_top">
+                    <PartImage name="calendar_day_0_top" x="113" y="52" width="31" height="57">
+                        <Image resource="calendar_day_0_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_10_top">
+                    <PartImage name="calendar_day_10_top" x="82" y="52" width="62" height="71">
+                        <Image resource="calendar_day_10_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_11_top">
+                    <PartImage name="calendar_day_11_top" x="82" y="53" width="61" height="70">
+                        <Image resource="calendar_day_11_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_12_top">
+                    <PartImage name="calendar_day_12_top" x="82" y="55" width="65" height="68">
+                        <Image resource="calendar_day_12_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_13_top">
+                    <PartImage name="calendar_day_13_top" x="82" y="53" width="64" height="70">
+                        <Image resource="calendar_day_13_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_14_top">
+                    <PartImage name="calendar_day_14_top" x="82" y="52" width="64" height="71">
+                        <Image resource="calendar_day_14_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_15_top">
+                    <PartImage name="calendar_day_15_top" x="82" y="53" width="64" height="70">
+                        <Image resource="calendar_day_15_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_16_top">
+                    <PartImage name="calendar_day_16_top" x="82" y="54" width="61" height="69">
+                        <Image resource="calendar_day_16_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_17_top">
+                    <PartImage name="calendar_day_17_top" x="82" y="54" width="66" height="69">
+                        <Image resource="calendar_day_17_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_18_top">
+                    <PartImage name="calendar_day_18_top" x="82" y="52" width="63" height="71">
+                        <Image resource="calendar_day_18_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_19_top">
+                    <PartImage name="calendar_day_19_top" x="82" y="54" width="64" height="69">
+                        <Image resource="calendar_day_19_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_1_top">
+                    <PartImage name="calendar_day_1_top" x="103" y="52" width="25" height="64">
+                        <Image resource="calendar_day_1_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_20_top">
+                    <PartImage name="calendar_day_20_top" x="79" y="52" width="65" height="70">
+                        <Image resource="calendar_day_20_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_21_top">
+                    <PartImage name="calendar_day_21_top" x="79" y="53" width="64" height="69">
+                        <Image resource="calendar_day_21_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_22_top">
+                    <PartImage name="calendar_day_22_top" x="79" y="55" width="68" height="67">
+                        <Image resource="calendar_day_22_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_23_top">
+                    <PartImage name="calendar_day_23_top" x="79" y="53" width="67" height="69">
+                        <Image resource="calendar_day_23_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_24_top">
+                    <PartImage name="calendar_day_24_top" x="79" y="52" width="67" height="70">
+                        <Image resource="calendar_day_24_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_25_top">
+                    <PartImage name="calendar_day_25_top" x="79" y="53" width="68" height="69">
+                        <Image resource="calendar_day_25_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_26_top">
+                    <PartImage name="calendar_day_26_top" x="79" y="55" width="64" height="67">
+                        <Image resource="calendar_day_26_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_27_top">
+                    <PartImage name="calendar_day_27_top" x="79" y="54" width="69" height="68">
+                        <Image resource="calendar_day_27_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_28_top">
+                    <PartImage name="calendar_day_28_top" x="79" y="53" width="66" height="69">
+                        <Image resource="calendar_day_28_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_29_top">
+                    <PartImage name="calendar_day_29_top" x="79" y="54" width="67" height="68">
+                        <Image resource="calendar_day_29_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_2_top">
+                    <PartImage name="calendar_day_2_top" x="95" y="55" width="36" height="59">
+                        <Image resource="calendar_day_2_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_30_top">
+                    <PartImage name="calendar_day_30_top" x="78" y="52" width="66" height="69">
+                        <Image resource="calendar_day_30_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_31_top">
+                    <PartImage name="calendar_day_31_top" x="78" y="53" width="65" height="68">
+                        <Image resource="calendar_day_31_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_3_top">
+                    <PartImage name="calendar_day_3_top" x="95" y="53" width="35" height="60">
+                        <Image resource="calendar_day_3_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_4_top">
+                    <PartImage name="calendar_day_4_top" x="92" y="51" width="37" height="62">
+                        <Image resource="calendar_day_4_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_5_top">
+                    <PartImage name="calendar_day_5_top" x="94" y="51" width="37" height="63">
+                        <Image resource="calendar_day_5_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_6_top">
+                    <PartImage name="calendar_day_6_top" x="93" y="54" width="34" height="59">
+                        <Image resource="calendar_day_6_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_7_top">
+                    <PartImage name="calendar_day_7_top" x="96" y="52" width="37" height="61">
+                        <Image resource="calendar_day_7_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_8_top">
+                    <PartImage name="calendar_day_8_top" x="92" y="51" width="37" height="62">
+                        <Image resource="calendar_day_8_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_day_9_top">
+                    <PartImage name="calendar_day_9_top" x="94" y="53" width="36" height="61">
+                        <Image resource="calendar_day_9_top" />
+                    </PartImage>
+                </Compare>
+            </Condition>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </Group>
+        <Group name="calendar_week_top" x="-8" y="0" width="320" height="320">
+            <Condition>
+                <Expressions>
+                    <Expression name="show_calendar_week_friday_top">[DAY_OF_WEEK] == 6</Expression>
+                    <Expression name="show_calendar_week_monday_top">[DAY_OF_WEEK] == 2</Expression>
+                    <Expression name="show_calendar_week_saturday_top">[DAY_OF_WEEK] == 7</Expression>
+                    <Expression name="show_calendar_week_sunday_top">[DAY_OF_WEEK] == 1</Expression>
+                    <Expression name="show_calendar_week_thursday_top">[DAY_OF_WEEK] == 5</Expression>
+                    <Expression name="show_calendar_week_tuesday_top">[DAY_OF_WEEK] == 3</Expression>
+                    <Expression name="show_calendar_week_wednesday_top">[DAY_OF_WEEK] == 4</Expression>
+                </Expressions>
+                <Compare expression="show_calendar_week_friday_top">
+                    <PartImage name="calendar_week_friday_top" x="106" y="86" width="76" height="46">
+                        <Image resource="calendar_week_friday_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_week_monday_top">
+                    <PartImage name="calendar_week_monday_top" x="106" y="82" width="81" height="49">
+                        <Image resource="calendar_week_monday_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_week_saturday_top">
+                    <PartImage name="calendar_week_saturday_top" x="110" y="81" width="91" height="50">
+                        <Image resource="calendar_week_saturday_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_week_sunday_top">
+                    <PartImage name="calendar_week_sunday_top" x="110" y="84" width="79" height="50">
+                        <Image resource="calendar_week_sunday_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_week_thursday_top">
+                    <PartImage name="calendar_week_thursday_top" x="101" y="81" width="94" height="55">
+                        <Image resource="calendar_week_thursday_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_week_tuesday_top">
+                    <PartImage name="calendar_week_tuesday_top" x="101" y="81" width="90" height="55">
+                        <Image resource="calendar_week_tuesday_top" />
+                    </PartImage>
+                </Compare>
+                <Compare expression="show_calendar_week_wednesday_top">
+                    <PartImage name="calendar_week_wednesday_top" x="107" y="83" width="101" height="55">
+                        <Image resource="calendar_week_wednesday_top" />
+                    </PartImage>
+                </Compare>
+            </Condition>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </Group>
+        <Group name="ambient_date_text" x="0" y="0" width="320" height="320" alpha="0">
+        <!-- Facer layer 6 -->
+        <PartDraw name="layer_6" x="45" y="115" width="71" height="26" pivotX="0" pivotY="0" angle="315">
+            <Rectangle x="0" y="0" width="71" height="26">
+                <Fill color="#FFFFFFFF" />
+            </Rectangle>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartDraw>
+        <!-- Facer layer 7 -->
+        <PartText name="layer_7" x="50" y="40" width="161" height="90" pivotY="0.766667" angle="350">
+            <Text align="CENTER">
+                <Font family="arvo_bold" size="67" color="#FFFFFFFF">
+                    <Outline color="#FFFFFFFF" width="10">
+                        <Template>%d<Parameter expression="[DAY]" /></Template>
+                    </Outline>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartText>
+        <!-- Facer layer 8 -->
+        <PartText name="layer_8" x="59" y="44" width="144" height="81" pivotY="0.765432" angle="345">
+            <Text align="CENTER">
+                <Font family="arvo_bold" size="60" color="#FFFFFFFF">
+                    <Outline color="#FFFFFFFF" width="10">
+                        <Template>%d<Parameter expression="[DAY]" /></Template>
+                    </Outline>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartText>
+        <!-- Facer layer 9 -->
+        <PartText name="layer_9" x="-25" y="37" width="144" height="81" pivotY="0.765432" angle="32">
+            <Text align="CENTER">
+                <Font family="arvo_bold" size="60" color="#FFFFFFFF">
+                    <Outline color="#FFFFFFFF" width="10">
+                        <Template>%d<Parameter expression="[MONTH]" /></Template>
+                    </Outline>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartText>
+        <!-- Facer layer 10 -->
+        <PartText name="layer_10" x="5" y="52" width="101" height="57" pivotY="0.754386" angle="24">
+            <Text align="CENTER">
+                <Font family="arvo_bold" size="42" color="#FF000000">
+                    <Outline color="#FF000000" width="10">
+                        <Template>%d<Parameter expression="[MONTH]" /></Template>
+                    </Outline>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartText>
+        <!-- Facer layer 11 -->
+        <PartText name="layer_11" x="62" y="46" width="139" height="78" pivotY="0.769231" angle="345">
+            <Text align="CENTER">
+                <Font family="arvo_bold" size="58" color="#FF000000">
+                    <Outline color="#FF000000" width="10">
+                        <Template>%d<Parameter expression="[DAY]" /></Template>
+                    </Outline>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartText>
+        <!-- Facer layer 12 -->
+        <PartDraw name="layer_12" x="53" y="118" width="53" height="16" pivotX="0" pivotY="0" angle="310">
+            <Rectangle x="0" y="0" width="53" height="16">
+                <Fill color="#FF000000" />
+            </Rectangle>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartDraw>
+        <!-- Facer layer 13 -->
+        <PartText name="layer_13_support" x="9" y="53" width="96" height="54" pivotY="0.759259" scaleX="0.94128804" scaleY="0.94128804" angle="28">
+            <Text align="CENTER">
+                <Font family="arvo_bold" size="40" color="#FF000000">
+                    <Outline color="#FF000000" width="2">
+                        <Template>%d<Parameter expression="[MONTH]" /></Template>
+                    </Outline>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartText>
+        <PartText name="layer_13" x="9" y="53" width="96" height="54" pivotY="0.759259" scaleX="0.94128804" scaleY="0.94128804" angle="28">
+            <Text align="CENTER">
+                <Font family="arvo_bold" size="40" color="#FFFFFFFF">
+                    <Template>%d<Parameter expression="[MONTH]" /></Template>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="tintColor" value="#FFFFFFFF" />
+        </PartText>
+        <!-- Facer layer 14 -->
+        <PartText name="layer_14_support" x="64" y="48" width="125" height="70" pivotY="0.771429" scaleX="0.95089302" scaleY="0.95089302" angle="351">
+            <Text align="CENTER">
+                <Font family="arvo_bold" size="52" color="#FF000000">
+                    <Outline color="#FF000000" width="2">
+                        <Template>%d<Parameter expression="[DAY]" /></Template>
+                    </Outline>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartText>
+        <PartText name="layer_14" x="64" y="48" width="125" height="70" pivotY="0.771429" scaleX="0.95089302" scaleY="0.95089302" angle="351">
+            <Text align="CENTER">
+                <Font family="arvo_bold" size="52" color="#FFFFFFFF">
+                    <Template>%d<Parameter expression="[DAY]" /></Template>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="tintColor" value="#FFFFFFFF" />
+        </PartText>
+        <!-- Facer layer 15 -->
+        <PartDraw name="layer_15" x="60" y="113" width="43" height="6" pivotX="0" pivotY="0" angle="315">
+            <Rectangle x="0" y="0" width="43" height="6">
+                <Fill color="#FFFFFFFF" />
+            </Rectangle>
+            <Variant mode="AMBIENT" target="tintColor" value="#FFFFFFFF" />
+        </PartDraw>
+            <Variant mode="AMBIENT" target="alpha" value="255" />
+        </Group>
+        <PartText name="layer_17" x="54" y="92" width="187" height="46" pivotY="0.760870" angle="347" alpha="0">
+            <Text align="CENTER">
+                <Font family="bangers" size="34" color="#FFFFFFFF">
+                    <Template>%s<Parameter expression="[DAY_OF_WEEK_F]" /></Template>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="alpha" value="255" />
+        </PartText>
+        <!-- Facer layer 20 -->
+        <!-- Three-frame Persona weather artwork; OS weather remains the data source. -->
+        <Condition>
+            <Expressions>
+                <Expression name="weather_sun">[WEATHER.IS_AVAILABLE] &amp;&amp; ([WEATHER.CONDITION] == 1 || [WEATHER.CONDITION] == 8)</Expression>
+                <Expression name="weather_cloud">[WEATHER.IS_AVAILABLE] &amp;&amp; ([WEATHER.CONDITION] == 2 || [WEATHER.CONDITION] == 3 || [WEATHER.CONDITION] == 13 || [WEATHER.CONDITION] == 14 || [WEATHER.CONDITION] == 15)</Expression>
+                <Expression name="weather_rain">[WEATHER.IS_AVAILABLE] &amp;&amp; ([WEATHER.CONDITION] == 4 || [WEATHER.CONDITION] == 6 || [WEATHER.CONDITION] == 9 || [WEATHER.CONDITION] == 12)</Expression>
+                <Expression name="weather_snow">[WEATHER.IS_AVAILABLE] &amp;&amp; ([WEATHER.CONDITION] == 5 || [WEATHER.CONDITION] == 7 || [WEATHER.CONDITION] == 10 || [WEATHER.CONDITION] == 11)</Expression>
+            </Expressions>
+            <Compare expression="weather_sun">
+                <PartAnimatedImage name="weather_sun_animation" x="148" y="31" width="50" height="50">
+                    <AnimationController play="ON_VISIBLE" repeat="TRUE" beforePlaying="FIRST_FRAME" afterPlaying="FIRST_FRAME" />
+                    <SequenceImages frameRate="3" loopCount="1" thumbnail="p5_weather_01d_0">
+                        <Image resource="p5_weather_01d_0" />
+                        <Image resource="p5_weather_01d_1" />
+                        <Image resource="p5_weather_01d_2" />
+                    </SequenceImages>
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                </PartAnimatedImage>
+            </Compare>
+            <Compare expression="weather_cloud">
+                <PartAnimatedImage name="weather_cloud_animation" x="148" y="31" width="50" height="50">
+                    <AnimationController play="ON_VISIBLE" repeat="TRUE" beforePlaying="FIRST_FRAME" afterPlaying="FIRST_FRAME" />
+                    <SequenceImages frameRate="3" loopCount="1" thumbnail="p5_weather_02d_0">
+                        <Image resource="p5_weather_02d_0" />
+                        <Image resource="p5_weather_02d_1" />
+                        <Image resource="p5_weather_02d_2" />
+                    </SequenceImages>
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                </PartAnimatedImage>
+            </Compare>
+            <Compare expression="weather_rain">
+                <PartAnimatedImage name="weather_rain_animation" x="148" y="31" width="50" height="50">
+                    <AnimationController play="ON_VISIBLE" repeat="TRUE" beforePlaying="FIRST_FRAME" afterPlaying="FIRST_FRAME" />
+                    <SequenceImages frameRate="3" loopCount="1" thumbnail="p5_weather_09d_0">
+                        <Image resource="p5_weather_09d_0" />
+                        <Image resource="p5_weather_09d_1" />
+                        <Image resource="p5_weather_09d_2" />
+                    </SequenceImages>
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                </PartAnimatedImage>
+            </Compare>
+            <Compare expression="weather_snow">
+                <PartAnimatedImage name="weather_snow_animation" x="148" y="31" width="50" height="50">
+                    <AnimationController play="ON_VISIBLE" repeat="TRUE" beforePlaying="FIRST_FRAME" afterPlaying="FIRST_FRAME" />
+                    <SequenceImages frameRate="3" loopCount="1" thumbnail="p5_weather_13d_0">
+                        <Image resource="p5_weather_13d_0" />
+                        <Image resource="p5_weather_13d_1" />
+                        <Image resource="p5_weather_13d_2" />
+                    </SequenceImages>
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                </PartAnimatedImage>
+            </Compare>
+            <Default>
+                <PartText name="weather_unavailable" x="159" y="38" width="36" height="36">
+                    <Text align="CENTER">
+                        <Font family="SYNC_TO_DEVICE" size="24" color="#FF000000">?</Font>
+                    </Text>
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                </PartText>
+            </Default>
+        </Condition>
+        <!-- Facer layer 30 -->
+        <Condition>
+            <Expressions>
+                <Expression name="show_30">[HOUR_0_23] &gt;= 5 &amp;&amp; [HOUR_0_23] &lt; 12</Expression>
+            </Expressions>
+            <Compare expression="show_30">
+                <PartText name="layer_30" x="182" y="219" width="127" height="32" pivotY="0.75" angle="7">
+                    <Text align="CENTER">
+                        <Font family="yikes" size="24" color="#FF000000">
+                            <Outline color="#FF000000" width="8">Morning</Outline>
+                        </Font>
+                    </Text>
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                </PartText>
+            </Compare>
+        </Condition>
+        <!-- Facer layer 31 -->
+        <Condition>
+            <Expressions>
+                <Expression name="show_31">[HOUR_0_23] &gt;= 5 &amp;&amp; [HOUR_0_23] &lt; 12</Expression>
+            </Expressions>
+            <Compare expression="show_31">
+                <PartText name="layer_31_support" x="181" y="218" width="127" height="32" pivotY="0.75" scaleX="0.960498" scaleY="0.960498" angle="7">
+                    <Text align="CENTER">
+                        <Font family="yikes" size="24" color="#FF000000">
+                            <Outline color="#FF000000" width="2">Morning</Outline>
+                        </Font>
+                    </Text>
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                </PartText>
+                <PartText name="layer_31" x="181" y="218" width="127" height="32" pivotY="0.75" scaleX="0.960498" scaleY="0.960498" angle="7">
+                    <Text align="CENTER">
+                        <Font family="yikes" size="24" color="#FFFFFFFF">Morning</Font>
+                    </Text>
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                </PartText>
+            </Compare>
+        </Condition>
+        <!-- Facer layer 32: disabled in source -->
+        <!-- Facer layer 33 -->
+        <Condition>
+            <Expressions>
+                <Expression name="show_33">[HOUR_0_23] &gt;= 12 &amp;&amp; [HOUR_0_23] &lt; 13</Expression>
+            </Expressions>
+            <Compare expression="show_33">
+                <PartText name="layer_33" x="182" y="219" width="127" height="32" pivotY="0.75" angle="7">
+                    <Text align="CENTER">
+                        <Font family="yikes" size="24" color="#FF000000">
+                            <Outline color="#FF000000" width="8">Noon</Outline>
+                        </Font>
+                    </Text>
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                </PartText>
+            </Compare>
+        </Condition>
+        <!-- Facer layer 34 -->
+        <Condition>
+            <Expressions>
+                <Expression name="show_34">[HOUR_0_23] &gt;= 12 &amp;&amp; [HOUR_0_23] &lt; 13</Expression>
+            </Expressions>
+            <Compare expression="show_34">
+                <PartText name="layer_34_support" x="181" y="218" width="127" height="32" pivotY="0.75" scaleX="0.960498" scaleY="0.960498" angle="7">
+                    <Text align="CENTER">
+                        <Font family="yikes" size="24" color="#FF000000">
+                            <Outline color="#FF000000" width="2">Noon</Outline>
+                        </Font>
+                    </Text>
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                </PartText>
+                <PartText name="layer_34" x="181" y="218" width="127" height="32" pivotY="0.75" scaleX="0.960498" scaleY="0.960498" angle="7">
+                    <Text align="CENTER">
+                        <Font family="yikes" size="24" color="#FFFFFFFF">Noon</Font>
+                    </Text>
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                </PartText>
+            </Compare>
+        </Condition>
+        <!-- Facer layer 35: disabled in source -->
+        <!-- Facer layer 36 -->
+        <Condition>
+            <Expressions>
+                <Expression name="show_36">[HOUR_0_23] &gt;= 13 &amp;&amp; [HOUR_0_23] &lt; 18</Expression>
+            </Expressions>
+            <Compare expression="show_36">
+                <PartText name="layer_36" x="175" y="217" width="127" height="32" pivotY="0.75" angle="7">
+                    <Text align="CENTER">
+                        <Font family="yikes" size="24" color="#FF000000">
+                            <Outline color="#FF000000" width="8">Afternoon</Outline>
+                        </Font>
+                    </Text>
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                </PartText>
+            </Compare>
+        </Condition>
+        <!-- Facer layer 37 -->
+        <Condition>
+            <Expressions>
+                <Expression name="show_37">[HOUR_0_23] &gt;= 13 &amp;&amp; [HOUR_0_23] &lt; 18</Expression>
+            </Expressions>
+            <Compare expression="show_37">
+                <PartText name="layer_37_support" x="175" y="215" width="127" height="32" pivotY="0.75" scaleX="0.960498" scaleY="0.960498" angle="7">
+                    <Text align="CENTER">
+                        <Font family="yikes" size="24" color="#FF000000">
+                            <Outline color="#FF000000" width="2">Afternoon</Outline>
+                        </Font>
+                    </Text>
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                </PartText>
+                <PartText name="layer_37" x="175" y="215" width="127" height="32" pivotY="0.75" scaleX="0.960498" scaleY="0.960498" angle="7">
+                    <Text align="CENTER">
+                        <Font family="yikes" size="24" color="#FFFFFFFF">Afternoon</Font>
+                    </Text>
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                </PartText>
+            </Compare>
+        </Condition>
+        <!-- Facer layer 38: disabled in source -->
+        <!-- Facer layer 39 -->
+        <Condition>
+            <Expressions>
+                <Expression name="show_39">[HOUR_0_23] &gt;= 18 &amp;&amp; [HOUR_0_23] &lt; 24</Expression>
+            </Expressions>
+            <Compare expression="show_39">
+                <PartText name="layer_39" x="182" y="219" width="127" height="32" pivotY="0.75" angle="7">
+                    <Text align="CENTER">
+                        <Font family="yikes" size="24" color="#FF000000">
+                            <Outline color="#FF000000" width="8">Evening</Outline>
+                        </Font>
+                    </Text>
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                </PartText>
+            </Compare>
+        </Condition>
+        <!-- Facer layer 40 -->
+        <Condition>
+            <Expressions>
+                <Expression name="show_40">[HOUR_0_23] &gt;= 18 &amp;&amp; [HOUR_0_23] &lt; 24</Expression>
+            </Expressions>
+            <Compare expression="show_40">
+                <PartText name="layer_40_support" x="181" y="218" width="127" height="32" pivotY="0.75" scaleX="0.960498" scaleY="0.960498" angle="7">
+                    <Text align="CENTER">
+                        <Font family="yikes" size="24" color="#FF000000">
+                            <Outline color="#FF000000" width="2">Evening</Outline>
+                        </Font>
+                    </Text>
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                </PartText>
+                <PartText name="layer_40" x="181" y="218" width="127" height="32" pivotY="0.75" scaleX="0.960498" scaleY="0.960498" angle="7">
+                    <Text align="CENTER">
+                        <Font family="yikes" size="24" color="#FFFFFFFF">Evening</Font>
+                    </Text>
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                </PartText>
+            </Compare>
+        </Condition>
+        <!-- Facer layer 41: disabled in source -->
+        <!-- Facer layer 42 -->
+        <Condition>
+            <Expressions>
+                <Expression name="show_42">[HOUR_0_23] &gt;= 0 &amp;&amp; [HOUR_0_23] &lt; 5</Expression>
+            </Expressions>
+            <Compare expression="show_42">
+                <PartText name="layer_42" x="176" y="219" width="127" height="32" pivotY="0.75" angle="7">
+                    <Text align="CENTER">
+                        <Font family="yikes" size="24" color="#FF000000">
+                            <Outline color="#FF000000" width="8">Night</Outline>
+                        </Font>
+                    </Text>
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                </PartText>
+            </Compare>
+        </Condition>
+        <!-- Facer layer 43 -->
+        <Condition>
+            <Expressions>
+                <Expression name="show_43">[HOUR_0_23] &gt;= 0 &amp;&amp; [HOUR_0_23] &lt; 5</Expression>
+            </Expressions>
+            <Compare expression="show_43">
+                <PartText name="layer_43_support" x="176" y="218" width="127" height="32" pivotY="0.75" scaleX="0.960498" scaleY="0.960498" angle="7">
+                    <Text align="CENTER">
+                        <Font family="yikes" size="24" color="#FF000000">
+                            <Outline color="#FF000000" width="2">Night</Outline>
+                        </Font>
+                    </Text>
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                </PartText>
+                <PartText name="layer_43" x="176" y="218" width="127" height="32" pivotY="0.75" scaleX="0.960498" scaleY="0.960498" angle="7">
+                    <Text align="CENTER">
+                        <Font family="yikes" size="24" color="#FFFFFFFF">Night</Font>
+                    </Text>
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                </PartText>
+            </Compare>
+        </Condition>
+        <!-- Facer layer 44: disabled in source -->
+        <!-- Facer layer 45 -->
+        <PartText name="layer_45" x="85" y="141" width="52" height="78" pivotY="0.743590" angle="355">
+            <Text align="CENTER">
+                <Font family="yikes" size="58" color="#FF000000">
+                    <Outline color="#FF000000" width="10">:</Outline>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartText>
+        <!-- Facer layer 46 -->
+        <PartText name="layer_46" x="194" y="138" width="54" height="81" pivotY="0.753086" angle="344">
+            <Text align="CENTER">
+                <Font family="yikes" size="60" color="#FF000000">
+                    <Outline color="#FF000000" width="10">:</Outline>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartText>
+        <!-- Facer layer 47 -->
+        <Group name="hour_backing" x="-78" y="121" width="275" height="104" pivotX="0.67272727" pivotY="0.75" angle="345">
+            <!-- Keep the stroked final digit inside its text box without moving its original right anchor. -->
+            <Group name="hour_backing_clearance" x="0" y="0" width="275" height="104">
+                <Transform target="x" value="[HOUR_1_12] == 1 ? 77.804359 : [HOUR_1_12] == 2 ? 72.807472 : [HOUR_1_12] == 3 ? 71.535202 : [HOUR_1_12] == 4 ? 70.852966 : [HOUR_1_12] == 5 ? 71.092674 : [HOUR_1_12] == 6 ? 72.383385 : [HOUR_1_12] == 7 ? 76.808670 : [HOUR_1_12] == 8 ? 68.824715 : [HOUR_1_12] == 9 ? 72.346504 : [HOUR_1_12] == 10 ? 54.792862 : [HOUR_1_12] == 11 ? 63.108719 : 58.111832" />
+        <PartText name="layer_47" x="0" y="0" width="185" height="104">
+            <Text align="CENTER">
+                <Font family="yikes" size="77" color="#FF000000">
+                    <Outline color="#FF000000" width="10">
+                        <Template>%d<Parameter expression="[HOUR_1_12]" /></Template>
+                    </Outline>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartText>
+            </Group>
+        </Group>
+        <!-- Facer layer 48 -->
+        <Group name="hour_foreground" x="-75" y="128" width="255" height="99" pivotX="0.68627451" pivotY="0.747475" scaleX="0.97010298" scaleY="0.97010298" angle="352">
+        <Group name="hour_overhang_clearance" x="0" y="0" width="255" height="99">
+            <!-- Centered glyphs retain the original right alignment using Yikes 70 advance widths. -->
+            <Transform target="x" value="[HOUR_1_12] == 1 ? 74.140289 : [HOUR_1_12] == 2 ? 69.597656 : [HOUR_1_12] == 3 ? 68.441040 : [HOUR_1_12] == 4 ? 67.820831 : [HOUR_1_12] == 5 ? 68.038742 : [HOUR_1_12] == 6 ? 69.212120 : [HOUR_1_12] == 7 ? 73.235115 : [HOUR_1_12] == 8 ? 65.976959 : [HOUR_1_12] == 9 ? 69.178596 : [HOUR_1_12] == 10 ? 53.220695 : [HOUR_1_12] == 11 ? 60.780579 : 56.237946" />
+        <PartText name="layer_48_support" x="0" y="0" width="175" height="99">
+            <Text align="CENTER">
+                <Font family="yikes" size="70" color="#FF000000">
+                    <Outline color="#FF000000" width="2">
+                        <Template>%d<Parameter expression="[HOUR_1_12]" /></Template>
+                    </Outline>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartText>
+        <PartText name="layer_48" x="0" y="0" width="175" height="99">
+            <Text align="CENTER">
+                <Font family="yikes" size="70" color="#FFFFFFFF">
+                    <Template>%d<Parameter expression="[HOUR_1_12]" /></Template>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="tintColor" value="#FFFFFFFF" />
+        </PartText>
+        </Group>
+        </Group>
+        <!-- Facer layer 49 -->
+        <PartText name="layer_49" x="77" y="130" width="173" height="97" pivotY="0.752577" scaleX="1.02" scaleY="1.02" angle="357">
+            <Text align="CENTER">
+                <Font family="yikes" size="72" color="#FF000000">
+                    <Outline color="#FF000000" width="10">
+                        <Template>%s<Parameter expression="[MINUTE_Z]" /></Template>
+                    </Outline>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartText>
+        <!-- Facer layer 50 -->
+        <PartText name="layer_50_support" x="73" y="130" width="173" height="97" pivotY="0.752577" scaleX="0.97010298" scaleY="0.97010298" angle="3">
+            <Text align="CENTER">
+                <Font family="yikes" size="69" color="#FF000000">
+                    <Outline color="#FF000000" width="2">
+                        <Template>%s<Parameter expression="[MINUTE_Z]" /></Template>
+                    </Outline>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartText>
+        <PartText name="layer_50" x="73" y="130" width="173" height="97" pivotY="0.752577" scaleX="0.97010298" scaleY="0.97010298" angle="3">
+            <Text align="CENTER">
+                <Font family="yikes" size="69" color="#FFFFFFFF">
+                    <Template>%s<Parameter expression="[MINUTE_Z]" /></Template>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="tintColor" value="#FFFFFFFF" />
+        </PartText>
+        <!-- Facer layer 51 -->
+        <PartText name="layer_51" x="190" y="136" width="144" height="81" pivotY="0.753086" angle="358">
+            <Text align="CENTER">
+                <Font family="yikes" size="60" color="#FF000000">
+                    <Outline color="#FF000000" width="10">
+                        <Template>%s<Parameter expression="[SECOND_Z]" /></Template>
+                    </Outline>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartText>
+        <!-- Facer layer 52 -->
+        <PartText name="layer_52_support" x="192" y="134" width="144" height="81" pivotY="0.753086" scaleX="0.960498" scaleY="0.960498" angle="353">
+            <Text align="CENTER">
+                <Font family="yikes" size="60" color="#FF000000">
+                    <Outline color="#FF000000" width="2">
+                        <Template>%s<Parameter expression="[SECOND_Z]" /></Template>
+                    </Outline>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartText>
+        <PartText name="layer_52" x="192" y="134" width="144" height="81" pivotY="0.753086" scaleX="0.960498" scaleY="0.960498" angle="353">
+            <Text align="CENTER">
+                <Font family="yikes" size="60" color="#FFFFFFFF">
+                    <Template>%s<Parameter expression="[SECOND_Z]" /></Template>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartText>
+        <!-- Facer layer 53 -->
+        <PartText name="layer_53_support" x="191" y="142" width="49" height="73" pivotY="0.753425" scaleX="0.960498" scaleY="0.960498" angle="355">
+            <Text align="CENTER">
+                <Font family="yikes" size="54" color="#FF000000">
+                    <Outline color="#FF000000" width="2">:</Outline>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartText>
+        <PartText name="layer_53" x="191" y="142" width="49" height="73" pivotY="0.753425" scaleX="0.960498" scaleY="0.960498" angle="355">
+            <Text align="CENTER">
+                <Font family="yikes" size="54" color="#FFFFFFFF">:</Font>
+            </Text>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartText>
+        <!-- Facer layer 54 -->
+        <PartText name="layer_54_support" x="86" y="142" width="49" height="73" pivotY="0.753425" scaleX="0.960498" scaleY="0.960498" angle="355">
+            <Text align="CENTER">
+                <Font family="yikes" size="54" color="#FF000000">
+                    <Outline color="#FF000000" width="2">:</Outline>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartText>
+        <PartText name="layer_54" x="86" y="142" width="49" height="73" pivotY="0.753425" scaleX="0.960498" scaleY="0.960498" angle="355">
+            <Text align="CENTER">
+                <Font family="yikes" size="54" color="#FFFFFFFF">:</Font>
+            </Text>
+            <Variant mode="AMBIENT" target="tintColor" value="#FFFFFFFF" />
+        </PartText>
+        <PartImage name="layer_59" x="12" y="209" width="161" height="125" angle="344" scaleX="0.99921775" scaleY="0.99863330">
+            <Transform target="x" value="11.5" />
+            <Transform target="y" value="208.5" />
+            <Image resource="p5_status_choice" />
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartImage>
+        <!-- Facer layer 55 -->
+        <PartImage name="layer_55" x="67" y="235" width="11" height="18" angle="327" tintColor="#FFF03A3A" scaleX="1.62383014" scaleY="1.59877104">
+            <Transform target="x" value="67.43673366" />
+            <Transform target="y" value="234.56607905" />
+            <Image resource="fuwg0gnk2o" />
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartImage>
+        <!-- Facer layer 56 -->
+        <PartImage name="layer_56" x="68" y="236" width="9" height="15" angle="327" scaleX="1.59891890" scaleY="1.64460229">
+            <Transform target="x" value="68.43673366" />
+            <Transform target="y" value="236.06607905" />
+            <Image resource="fuwg0gnk2o" />
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartImage>
+        <!-- Facer layer 57 -->
+        <PartText name="layer_57" x="49" y="218" width="104" height="24" pivotX="0.5" pivotY="0.75" angle="333" scaleX="1.1">
+            <Text align="CENTER">
+                <Font family="yikes" size="18" color="#FFF03A3A">
+                    <Outline color="#FFF03A3A" width="4">
+                        <Template>%d<Parameter expression="[STEP_COUNT]" /></Template>
+                    </Outline>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartText>
+        <!-- Facer layer 58 -->
+        <PartText name="layer_58" x="49" y="218" width="104" height="24" pivotX="0.5" pivotY="0.75" angle="333" scaleX="1.1">
+            <Text align="CENTER">
+                <Font family="yikes" size="18" color="#FFFFFFFF">
+                    <Template>%d<Parameter expression="[STEP_COUNT]" /></Template>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartText>
+        <PartText name="battery_backing" x="108" y="280" width="50" height="24" pivotX="0.5" pivotY="0.75" angle="0" scaleX="0.95">
+            <Text align="CENTER">
+                <Font family="yikes" size="18" color="#FFFF63FF">
+                    <Outline color="#FFFF63FF" width="3">
+                        <Template>%d<Parameter expression="[BATTERY_PERCENT]" /></Template>
+                    </Outline>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartText>
+        <!-- Facer layer 60 -->
+        <PartText name="layer_60" x="108" y="280" width="50" height="24" pivotX="0.5" pivotY="0.75" angle="0" scaleX="0.95">
+            <Text align="CENTER">
+                <Font family="yikes" size="18" color="#FFFFFFFF">
+                    <Template>%d<Parameter expression="[BATTERY_PERCENT]" /></Template>
+                </Font>
+            </Text>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartText>
+        <!-- Yikes temperature lettering with a white backing overlaps the weather icon's lower-right edge. -->
+        <Group name="temperature_label" x="181" y="61" width="76" height="32" pivotX="0" pivotY="0.75" angle="347">
+        <Condition>
+            <Expressions>
+                <Expression name="temperature_available">[WEATHER.IS_AVAILABLE] &amp;&amp; ([WEATHER.TEMPERATURE_UNIT] == 1 || [WEATHER.TEMPERATURE_UNIT] == 2)</Expression>
+            </Expressions>
+            <Compare expression="temperature_available">
+                <PartText name="temperature_backing" x="0" y="0" width="70" height="32">
+                    <Text align="START">
+                        <Font family="yikes" size="22" color="#FFFFFFFF">
+                            <Outline color="#FFFFFFFF" width="5">
+                                <Template>%.0f&#176;F<Parameter expression="[WEATHER.TEMPERATURE_UNIT] == 1 ? [WEATHER.TEMPERATURE] * 1.8 + 32 : [WEATHER.TEMPERATURE] * 1.0" /></Template>
+                            </Outline>
+                        </Font>
+                    </Text>
+                </PartText>
+                <PartText name="temperature" x="0" y="0" width="70" height="32">
+                    <Text align="START">
+                        <Font family="yikes" size="22" color="#FF000000">
+                            <Template>%.0f&#176;F<Parameter expression="[WEATHER.TEMPERATURE_UNIT] == 1 ? [WEATHER.TEMPERATURE] * 1.8 + 32 : [WEATHER.TEMPERATURE] * 1.0" /></Template>
+                        </Font>
+                    </Text>
+                </PartText>
+            </Compare>
+            <Default>
+                <PartText name="temperature_unavailable_backing" x="0" y="0" width="70" height="32">
+                    <Text align="START">
+                        <Font family="yikes" size="22" color="#FFFFFFFF">
+                            <Outline color="#FFFFFFFF" width="5">--</Outline>
+                        </Font>
+                    </Text>
+                </PartText>
+                <PartText name="temperature_unavailable" x="0" y="0" width="70" height="32">
+                    <Text align="START">
+                        <Font family="yikes" size="22" color="#FF000000">--</Font>
+                    </Text>
+                </PartText>
+            </Default>
+        </Condition>
+        <Condition>
+            <Expressions>
+                <Expression name="temperature_refresh_error">[WEATHER.IS_AVAILABLE] &amp;&amp; [WEATHER.IS_ERROR]</Expression>
+            </Expressions>
+            <Compare expression="temperature_refresh_error">
+                <PartText name="temperature_error_backing" x="64" y="8" width="10" height="18">
+                    <Text align="CENTER">
+                        <Font family="yikes" size="14" color="#FFFFFFFF">
+                            <Outline color="#FFFFFFFF" width="4">!</Outline>
+                        </Font>
+                    </Text>
+                </PartText>
+                <PartText name="temperature_error" x="64" y="8" width="10" height="18">
+                    <Text align="CENTER">
+                        <Font family="yikes" size="14" color="#FF000000">!</Font>
+                    </Text>
+                </PartText>
+            </Compare>
+        </Condition>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </Group>
+        <!-- Replaces Facer phone-battery layers 61/62 with heart rate. -->
+        <Condition>
+            <Expressions>
+                <Expression name="heart_rate_available">[HEART_RATE] &gt; 0 &amp;&amp; [HEART_RATE] &lt;= 240</Expression>
+            </Expressions>
+            <Compare expression="heart_rate_available">
+                <PartText name="heart_rate_backing" x="99" y="244" width="50" height="26" pivotX="0.5" pivotY="0.730769" angle="341">
+                    <Text align="CENTER">
+                        <Font family="yikes" size="19" color="#FF000000">
+                            <Outline color="#FF000000" width="5">
+                                <Template>%d<Parameter expression="round([HEART_RATE])" /></Template>
+                            </Outline>
+                        </Font>
+                    </Text>
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                </PartText>
+                <PartText name="layer_61" x="99" y="244" width="50" height="26" pivotX="0.5" pivotY="0.730769" angle="341">
+                    <Text align="CENTER">
+                        <Font family="yikes" size="19" color="#FF6BFFFF">
+                            <Template>%d<Parameter expression="round([HEART_RATE])" /></Template>
+                        </Font>
+                    </Text>
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                </PartText>
+            </Compare>
+            <Default>
+                <PartText name="heart_rate_unavailable_backing" x="99" y="244" width="50" height="26" pivotX="0.5" pivotY="0.730769" angle="341">
+                    <Text align="CENTER">
+                        <Font family="yikes" size="19" color="#FF000000">
+                            <Outline color="#FF000000" width="5">--</Outline>
+                        </Font>
+                    </Text>
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                </PartText>
+                <PartText name="heart_rate_unavailable" x="99" y="244" width="50" height="26" pivotX="0.5" pivotY="0.730769" angle="341">
+                    <Text align="CENTER">
+                        <Font family="yikes" size="19" color="#FF6BFFFF">--</Font>
+                    </Text>
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                </PartText>
+            </Default>
+        </Condition>
+        <PartImage name="layer_62" x="76" y="254" width="30" height="28" angle="0" scaleX="1.00128423" scaleY="1.01395871">
+            <Image resource="p5_heart" />
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartImage>
+        <!-- Facer layer 63 -->
+        <PartDraw name="layer_63" x="97" y="284" width="19" height="19" angle="359" scaleX="0.98244317" scaleY="0.98244317">
+            <Transform target="x" value="96.5" />
+            <Transform target="y" value="283.5" />
+            <Rectangle x="4" y="4" width="11" height="14">
+                <Fill color="#FFFF63FF" />
+            </Rectangle>
+            <Rectangle x="6" y="6" width="7" height="10">
+                <Fill color="#FF000000" />
+            </Rectangle>
+            <Rectangle x="7" y="2" width="5" height="2">
+                <Fill color="#FFFF63FF" />
+            </Rectangle>
+            <Rectangle x="7" y="8" width="5" height="7">
+                <Fill color="#FFFF63FF" />
+            </Rectangle>
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+        </PartDraw>
+        <!-- Facer layer 64: no source image -->
+        <!-- Facer layer 65: no source image -->
+    </Scene>
+</WatchFace>
